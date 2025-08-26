@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Para Alberto — Dedicatoria</title>
+  <style>
+    :root {
+      --barca-red: #a50044;
+      --barca-blue: #004d98;
+      --gold: #f7d04b;
+      --bg: linear-gradient(135deg, var(--barca-red) 0%, #7c0036 35%, var(--barca-blue) 100%);
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+      color: #fff;
+      background: var(--bg) fixed;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+    header {
+      text-align: center;
+      padding: 12px 8px 20px;
+    }
+    h1 {
+      margin: 6px 0 8px;
+      font-size: clamp(28px, 4vw, 44px);
+      letter-spacing: 0.3px;
+      text-shadow: 0 2px 14px rgba(0,0,0,.25);
+    }
+    .tag { 
+      display: inline-block; 
+      padding: 6px 12px; 
+      border-radius: 999px; 
+      background: rgba(0,0,0,.25); 
+      font-weight: 600; 
+      letter-spacing: .3px;
+    }
+    .card {
+      background: rgba(0,0,0,.35);
+      border: 1px solid rgba(255,255,255,.15);
+      border-radius: 18px;
+      padding: clamp(14px, 2.2vw, 22px);
+      box-shadow: 0 10px 30px rgba(0,0,0,.25);
+      backdrop-filter: blur(3px);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 10px;
+    }
+    .grid img {
+      width: 100%; height: 100%; object-fit: cover; border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,.25);
+      border: 1px solid rgba(255,255,255,.15);
+    }
+    .g1 { grid-column: span 6; grid-row: span 6; }
+    .g2 { grid-column: span 6; grid-row: span 3; }
+    .g3 { grid-column: span 6; grid-row: span 3; }
+    .g4 { grid-column: span 12; grid-row: span 4; }
+    @media (max-width: 760px) {
+      .grid { grid-template-columns: repeat(6, 1fr); }
+      .g1, .g2, .g3, .g4 { grid-column: span 6; grid-row: span 3; }
+    }
+    .msg {
+      line-height: 1.6;
+      font-size: clamp(16px, 2.2vw, 20px);
+      white-space: pre-wrap;
+    }
+    footer {
+      text-align: center;
+      opacity: .9;
+      margin-top: 18px;
+      font-size: 12px;
+    }
+    .divider {
+      height: 1px; background: rgba(255,255,255,.25); margin: 16px 0 18px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="tag">Nuevo Spotify Camp Nou • Barcelona</div>
+      <h1>Para Alberto — Con orgullo y cariño</h1>
+    </header>
+    <div class="card" style="margin-bottom:16px;">
+      <div class="msg">Alberto, este billete no es solo para ver un partido, es para celebrar lo que eres y lo mucho que te admiro. Me siento orgulloso de tener un hermano como tú: noble, fuerte, luchador y con un corazón enorme.
+
+El nuevo Spotify Camp Nou será el escenario, pero lo verdaderamente especial será compartirlo contigo.
+
+Quiero que disfrutes cada grito, cada gol, cada piel de gallina y que este día quede grabado como uno de esos recuerdos que nunca se olvidan.
+
+Porque más allá del fútbol, lo que vale es el vínculo que tenemos y las experiencias que seguimos sumando juntos.
+
+Con todo mi cariño, tu hermano ❤️💙</div>
+      <div class="divider"></div>
+      <div class="grid">
+        <img class="g1" src="foto_1.jpg" alt="Foto 1">
+        <img class="g2" src="foto_2.jpg" alt="Foto 2">
+        <img class="g3" src="foto_3.jpg" alt="Foto 3">
+        <img class="g4" src="foto_4.jpg" alt="Foto 4">
+      </div>
+    </div>
+    <footer>Visca el Barça • Hecho con ❤️💙 — 2025-08-26</footer>
+  </div>
+</body>
+</html>
